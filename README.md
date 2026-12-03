@@ -13,18 +13,19 @@ and the Dow's seventh straight gain to 51,257. Every story was verified
 against two independent sources.
 
 Design note (from the 27 Nov mock-judge dry run and the 29 Nov edition):
-a dense grid collapses at 300px, so this edition is a dashboard — one big
-date headline, a six-stat strip, three large hero panels with a world map,
-ten mini panels, and a sourced list of the remaining 17 stories — with a
-date-check box naming the other days' news that was left out.
+a dense grid collapses at 300px, so this edition is a newspaper front page
+— one giant hero headline ("RUSSIA'S DEADLY NIGHT / 19+ KILLED IN UKRAINE")
+that stays readable at 300px, a secondary strip, and three columns of short
+headlines with one-line summaries. (A first dashboard draft failed its
+mock-judge on 300px legibility and was replaced by this layout.)
 
 The image is `entry.png`, 1024 by 1024 pixels, drawn deterministically
 from the 30 headlines below with the Python standard library + Pillow —
 the same build always writes the same bytes.
 
 Verified: two runs of the build write byte-identical PNGs
-(sha256 `41bdb3df192db89d75a900e785172e254feb80f6d28a0f402eda2a3b1f0dfb2b`,
-191,953 bytes, under the 1 MiB cap).
+(sha256 `cec8ceb709d6330f5d9ca762a2b7abec9c72a9d62143bd0e76ff7fa583d73638`,
+163,662 bytes, under the 1 MiB cap).
 
 ## The 30 stories
 

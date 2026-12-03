@@ -1,7 +1,7 @@
 // Entry for make.fun bounty news-image-20261203, "Sum up 3 December's world news
 // in one image", by @arafichan (Node 22, standard library only): its image is the
 // entry.png beside this file, and the program copies it to /output/entry.png.
-// The image is a one-day news dashboard for Thursday 3 December 2026: 30 verified
+// The image is a newspaper front page for Thursday 3 December 2026: 30 verified
 // stories in 9 regions, led by Russian drone strikes killing 19+ across Ukraine
 // (German embassy damaged in Kyiv), the Senate passing the Epstein files bill
 // unanimously, and the Dow's seventh straight gain to 51,257. The gate takes a
